@@ -2,13 +2,15 @@
 
 [![validate](https://github.com/Redsf/rag-internal-knowledge-chatbot/actions/workflows/validate.yml/badge.svg)](https://github.com/Redsf/rag-internal-knowledge-chatbot/actions/workflows/validate.yml)
 
-> Standalone reference build, pulled out of my [59-workflow n8n portfolio](https://github.com/Redsf/n8n-workflows). Credential-free — no secrets, API keys, or client data included.
+> Standalone reference build, pulled out of my [81-workflow n8n portfolio](https://github.com/Redsf/n8n-workflows). Credential-free — no secrets, API keys, or client data included.
 >
 > Full write-up (strategy, architecture, results) in the case study: [Redsf/internal-knowledge-chatbot-fintech →](https://github.com/Redsf/Redsf/blob/main/case-studies/internal-knowledge-chatbot-fintech.md)
 
 A Slack-native Q&A bot that answers employee questions from your company's internal documentation. Notion pages and Google Drive files are synced into a Pinecone vector store every night, and mentioning the bot in Slack triggers an AI agent that retrieves the relevant chunks and replies in-thread with a source link attached.
 
 Built for internal ops and knowledge-management teams that want documentation to stay searchable and current without anyone manually re-indexing it.
+
+![The workflow in n8n: a nightly sync from Notion and Google Drive into Pinecone, and a Slack Q&A agent that answers in-thread using the knowledge base as a RAG tool, plus an error trigger that notifies ops](docs/images/canvas.png)
 
 ## Production results
 

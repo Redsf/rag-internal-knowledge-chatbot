@@ -139,3 +139,7 @@ flowchart TD
     N23 --> N24
 ```
 <!-- ARCHITECTURE:END -->
+
+---
+
+⭐ If this saved you time, star the repo and follow [@Redsf](https://github.com/Redsf) for new n8n and AI automation tools.
